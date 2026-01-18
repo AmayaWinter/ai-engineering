@@ -1,0 +1,14 @@
+[project]
+name = "llm-playground"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "ipykernel",
+    "jupyterlab",
+    "ipywidgets",
+    "torch==2.9",
+    "transformers==4.57.1",
+    "tiktoken==0.12.0",
+    "ipython==9.2.0",
+    "huggingface_hub==0.34.0",
+]
